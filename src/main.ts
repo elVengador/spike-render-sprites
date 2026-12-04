@@ -101,9 +101,11 @@ const init = async () => {
     if (e.code === "KeyE") {
       console.log("change");
       positions = getAnimationPositions(ATTACK_ANIMATION);
+      (document.getElementById("message") as HTMLElement).textContent = "Press any key to change to Idle animation"
     } else {
       console.log("change");
       positions = getAnimationPositions(IDLE2_ANIMATION);
+      (document.getElementById("message") as HTMLElement).textContent = "Press E to change to Attack animation"
     }
   });
 };

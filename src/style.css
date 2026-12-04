@@ -3,11 +3,30 @@
 }
 
 body {
+  font-family: "Trebuchet MS", sans-serif;
+  overflow: hidden;
   height: 100dvh;
   width: 100dvw;
   background-color: #343434;
   display: grid;
   place-items: center;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+h1 {
+  font-size: 36px;
+  text-align: center;
+  color: whitesmoke;
+}
+#message {
+  font-size: 30px;
+  text-align: center;
+  color: rgb(188, 188, 188);
 }
 
 canvas {
